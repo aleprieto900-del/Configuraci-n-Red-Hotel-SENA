@@ -1,0 +1,2072 @@
+{
+  "version": 7,
+  "nextId": 62,
+  "devices": [
+    {
+      "id": "dev1",
+      "type": "Router",
+      "name": "Router1",
+      "x": 417.6945584043915,
+      "y": -63.47770158521824,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.0.1",
+        "subnetMask": "255.255.255.0",
+        "gateway": "10.0.0.1",
+        "dhcpEnabled": false
+      },
+      "interfaces": [
+        {
+          "name": "WAN0",
+          "type": "WAN",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "2B:17:BB:43:E0:4D",
+          "ipConfig": null
+        },
+        {
+          "name": "WAN1",
+          "type": "WAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "92:86:99:E6:32:3D",
+          "ipConfig": null
+        },
+        {
+          "name": "WAN2",
+          "type": "WAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "36:3F:AE:19:E4:02",
+          "ipConfig": null
+        },
+        {
+          "name": "WAN3",
+          "type": "WAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "53:18:67:C0:DE:D3",
+          "ipConfig": null
+        },
+        {
+          "name": "LAN0",
+          "type": "LAN",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "6D:02:89:11:EA:2A",
+          "ipConfig": {
+            "ipAddress": "192.168.1.254",
+            "subnetMask": "255.255.255.0",
+            "vlan": 1
+          }
+        },
+        {
+          "name": "LAN1",
+          "type": "LAN",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 2,
+          "status": "up",
+          "mac": "69:08:29:CD:36:03",
+          "ipConfig": {
+            "ipAddress": "192.168.2.254",
+            "subnetMask": "255.255.255.0",
+            "vlan": 2
+          }
+        },
+        {
+          "name": "LAN2",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 3,
+          "status": "up",
+          "mac": "10:AD:6A:E3:A9:25",
+          "ipConfig": {
+            "ipAddress": "192.168.3.254",
+            "subnetMask": "255.255.255.0",
+            "vlan": 3
+          }
+        },
+        {
+          "name": "LAN3",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 4,
+          "status": "up",
+          "mac": "BD:A8:5A:ED:DE:E7",
+          "ipConfig": {
+            "ipAddress": "192.168.4.254",
+            "subnetMask": "255.255.255.0",
+            "vlan": 4
+          }
+        },
+        {
+          "name": "LAN4",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 5,
+          "status": "up",
+          "mac": "F0:EE:23:9F:ED:FB",
+          "ipConfig": {
+            "ipAddress": "192.168.5.254",
+            "subnetMask": "255.255.255.0",
+            "vlan": 5
+          }
+        },
+        {
+          "name": "LAN5",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 6,
+          "status": "up",
+          "mac": "60:D7:67:EF:F1:F3",
+          "ipConfig": {
+            "ipAddress": "192.168.6.254",
+            "subnetMask": "255.255.255.0",
+            "vlan": 6
+          }
+        }
+      ],
+      "bandwidth": {
+        "total": 0,
+        "used": 0,
+        "isps": []
+      },
+      "vlanConfig": {
+        "LAN0": {
+          "vlanId": 1,
+          "network": "192.168.1.0/24",
+          "gateway": "192.168.1.254",
+          "dhcp": true
+        },
+        "LAN1": {
+          "vlanId": 2,
+          "network": "192.168.2.0/24",
+          "gateway": "192.168.2.254",
+          "dhcp": true
+        },
+        "LAN2": {
+          "vlanId": 3,
+          "network": "192.168.3.0/24",
+          "gateway": "192.168.3.254",
+          "dhcp": true
+        },
+        "LAN3": {
+          "vlanId": 4,
+          "network": "192.168.4.0/24",
+          "gateway": "192.168.4.254",
+          "dhcp": true
+        },
+        "LAN4": {
+          "vlanId": 5,
+          "network": "192.168.5.0/24",
+          "gateway": "192.168.5.254",
+          "dhcp": true
+        },
+        "LAN5": {
+          "vlanId": 6,
+          "network": "192.168.6.0/24",
+          "gateway": "192.168.6.254",
+          "dhcp": true
+        }
+      },
+      "dhcpServer": {
+        "poolName": "default",
+        "network": "192.168.1.0/24",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "leases": {
+          "192.168.1.12": {
+            "ip": "192.168.1.12",
+            "mac": "D5:E6:E7:43:D8:D0",
+            "device": "Display14",
+            "clientId": "dev14",
+            "time": 1779759677448
+          },
+          "192.168.1.13": {
+            "ip": "192.168.1.13",
+            "mac": "29:55:62:F3:FD:CC",
+            "device": "Display18",
+            "clientId": "dev18",
+            "time": 1779759695466
+          },
+          "192.168.1.14": {
+            "ip": "192.168.1.14",
+            "mac": "79:9D:F1:6C:3F:D0",
+            "device": "PC22",
+            "clientId": "dev22",
+            "time": 1779759868793
+          },
+          "192.168.1.15": {
+            "ip": "192.168.1.15",
+            "mac": "CF:E8:0F:3E:B3:43",
+            "device": "PC23",
+            "clientId": "dev23",
+            "time": 1779759872101
+          },
+          "192.168.1.16": {
+            "ip": "192.168.1.16",
+            "mac": "EA:93:11:BA:5F:56",
+            "device": "IPPhone25",
+            "clientId": "dev25",
+            "time": 1779760043545
+          },
+          "192.168.1.17": {
+            "ip": "192.168.1.17",
+            "mac": "1D:A2:4E:9E:0C:D3",
+            "device": "Server26",
+            "clientId": "dev26",
+            "time": 1779760360240
+          },
+          "192.168.1.18": {
+            "ip": "192.168.1.18",
+            "mac": "8C:51:05:8B:DF:50",
+            "device": "PantallaCocina",
+            "clientId": "dev14",
+            "time": 1779762018273
+          }
+        },
+        "range": {
+          "start": "192.168.1.10",
+          "end": "192.168.1.200"
+        }
+      },
+      "loadBalancing": false,
+      "backupMode": false
+    },
+    {
+      "id": "dev4",
+      "type": "Camera",
+      "name": "CamPis1",
+      "x": -201.95706466818615,
+      "y": 291.3932555805078,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.10",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.1.1",
+        "dhcpEnabled": false
+      },
+      "interfaces": [
+        {
+          "name": "ETH-POE",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "BF:65:24:35:46:18",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev7",
+      "type": "SwitchPoE",
+      "name": "SwitchP1",
+      "x": -71.99962557518968,
+      "y": 471.4261702123191,
+      "status": "up",
+      "ipConfig": null,
+      "interfaces": [
+        {
+          "name": "FIB-IN",
+          "type": "UPLINK",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "EB:BB:D4:AF:96:74",
+          "ipConfig": null
+        },
+        {
+          "name": "FIB-OUT",
+          "type": "UPLINK",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "77:64:D0:68:B7:C5",
+          "ipConfig": null
+        },
+        {
+          "name": "poe2",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "76:61:66:78:D8:2A",
+          "ipConfig": null
+        },
+        {
+          "name": "poe3",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "AA:F9:8E:D2:9F:0E",
+          "ipConfig": null
+        },
+        {
+          "name": "poe4",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "52:3D:DD:92:B3:77",
+          "ipConfig": null
+        },
+        {
+          "name": "poe5",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "74:24:27:5E:F2:79",
+          "ipConfig": null
+        },
+        {
+          "name": "poe6",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "47:8C:97:87:D3:02",
+          "ipConfig": null
+        },
+        {
+          "name": "poe7",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "8B:70:21:D5:35:F1",
+          "ipConfig": null
+        },
+        {
+          "name": "poe8",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "CC:FB:ED:F3:E3:59",
+          "ipConfig": null
+        },
+        {
+          "name": "poe9",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "9A:86:13:51:C8:9A",
+          "ipConfig": null
+        },
+        {
+          "name": "poe10",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "BC:B6:A6:49:A8:5D",
+          "ipConfig": null
+        },
+        {
+          "name": "poe11",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "32:65:F8:EC:E0:03",
+          "ipConfig": null
+        },
+        {
+          "name": "poe12",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "32:95:19:E8:D6:3C",
+          "ipConfig": null
+        },
+        {
+          "name": "poe13",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "EE:4A:6E:34:0C:89",
+          "ipConfig": null
+        },
+        {
+          "name": "poe14",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "B3:C8:77:75:6C:4C",
+          "ipConfig": null
+        },
+        {
+          "name": "poe15",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "A7:09:C5:DE:DD:15",
+          "ipConfig": null
+        }
+      ],
+      "ports": 16,
+      "vlans": {
+        "1": {
+          "name": "default",
+          "network": "192.168.1.0/24",
+          "gateway": "192.168.1.254"
+        }
+      },
+      "_vlanPortConfig": {},
+      "inheritedVlan": null
+    },
+    {
+      "id": "dev8",
+      "type": "AP",
+      "name": "AP1",
+      "x": -71.99962557518968,
+      "y": 287.6425698590116,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.14",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": false,
+        "dhcpServer": "Router1",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH-UP",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "03:40:1C:05:A2:6E",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "CF:A0:CC:9E:10:E0",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN-MESH",
+          "type": "LAN",
+          "speed": "867Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "60:82:F2:51:6E:09",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN1",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "30:72:07:05:B7:A3",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN2",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "B6:88:75:06:3C:A0",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN3",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "21:43:66:69:17:9F",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN4",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "76:2C:A6:EB:A3:C2",
+          "ipConfig": null
+        }
+      ],
+      "ssid": "N815"
+    },
+    {
+      "id": "dev9",
+      "type": "AP",
+      "name": "AP2",
+      "x": 431.5854509101716,
+      "y": 278.89096984218753,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.11",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.1.254",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1(VLAN1)",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH-UP",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "5B:81:D1:2B:93:62",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "E0:89:FC:FD:59:E5",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN-MESH",
+          "type": "LAN",
+          "speed": "867Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "63:FE:86:A2:12:13",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN1",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "72:0A:48:9D:CB:2F",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN2",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "E1:A1:24:00:20:51",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN3",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "9B:B7:58:A2:5A:EE",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN4",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "3B:A2:63:9E:3A:A6",
+          "ipConfig": null
+        }
+      ],
+      "ssid": "N814"
+    },
+    {
+      "id": "dev14",
+      "type": "Display",
+      "name": "PantallaCocina",
+      "x": -134.47916360066876,
+      "y": 162.61971247580914,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.18",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "HDMI-IN0",
+          "type": "HDMI-IN",
+          "speed": "N/A",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "8C:51:05:8B:DF:50",
+          "ipConfig": null
+        },
+        {
+          "name": "HDMI-IN1",
+          "type": "HDMI-IN",
+          "speed": "N/A",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "7F:82:75:6A:7F:E9",
+          "ipConfig": null
+        },
+        {
+          "name": "HDMI-IN2",
+          "type": "HDMI-IN",
+          "speed": "N/A",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "68:E8:C4:F6:2C:DA",
+          "ipConfig": null
+        },
+        {
+          "name": "LAN0",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "52:89:1A:2E:63:6B",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "150Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "BC:3D:F9:6D:65:7B",
+          "ipConfig": null
+        }
+      ],
+      "brand": "Genérico"
+    },
+    {
+      "id": "dev18",
+      "type": "Display",
+      "name": "PantallaBar",
+      "x": -5.77131526818188,
+      "y": 165.1201696234732,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.18",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "HDMI-IN0",
+          "type": "HDMI-IN",
+          "speed": "N/A",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "C6:DE:AA:AB:82:5D",
+          "ipConfig": null
+        },
+        {
+          "name": "HDMI-IN1",
+          "type": "HDMI-IN",
+          "speed": "N/A",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "B2:7B:55:C0:D8:EA",
+          "ipConfig": null
+        },
+        {
+          "name": "HDMI-IN2",
+          "type": "HDMI-IN",
+          "speed": "N/A",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "0E:C2:F0:13:A0:23",
+          "ipConfig": null
+        },
+        {
+          "name": "LAN0",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "4C:83:9E:E2:0E:3C",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "150Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "DF:35:3C:87:62:C0",
+          "ipConfig": null
+        }
+      ],
+      "brand": "Genérico"
+    },
+    {
+      "id": "dev22",
+      "type": "PC",
+      "name": "PCcocina",
+      "x": -146.97507120576455,
+      "y": 577.8180994084626,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.11",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": false,
+        "dhcpServer": "Router1",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH0",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "35:50:6B:6F:C6:33",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "21:47:BE:9E:E3:87",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev23",
+      "type": "PC",
+      "name": "PCBar",
+      "x": -8.270496789201042,
+      "y": 585.1969704310338,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.12",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": false,
+        "dhcpServer": "Router1",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH0",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "39:5A:1B:59:D6:2A",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "7E:5C:2D:21:8B:E8",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev25",
+      "type": "IPPhone",
+      "name": "IPPhone25",
+      "x": -213.20338151277232,
+      "y": 468.92571306465504,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.10",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": false,
+        "dhcpServer": "Router1",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH-POE",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "B8:05:6A:61:AC:45",
+          "ipConfig": null
+        },
+        {
+          "name": "PC-PORT",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "B0:E7:37:AC:E1:5A",
+          "ipConfig": null
+        }
+      ],
+      "extension": "100",
+      "sipServer": ""
+    },
+    {
+      "id": "dev26",
+      "type": "Server",
+      "name": "Server3",
+      "x": 70.45372112290259,
+      "y": 468.68071222381207,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.13",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.0.1",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": false,
+        "dhcpServer": "Router1",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH0",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "77:67:E4:17:FE:6D",
+          "ipConfig": null
+        },
+        {
+          "name": "ETH1",
+          "type": "LAN",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "AB:F0:5A:30:C0:4C",
+          "ipConfig": null
+        },
+        {
+          "name": "MGMT",
+          "type": "MGMT",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "B0:0F:4B:D9:7A:9F",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev31",
+      "type": "SwitchPoE",
+      "name": "SwitchP2",
+      "x": 427.8366786286428,
+      "y": 451.4225130310068,
+      "status": "up",
+      "ipConfig": null,
+      "interfaces": [
+        {
+          "name": "FIB-IN",
+          "type": "UPLINK",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "F1:6B:19:50:FA:85",
+          "ipConfig": null
+        },
+        {
+          "name": "FIB-OUT",
+          "type": "UPLINK",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "EC:37:76:25:98:BF",
+          "ipConfig": null
+        },
+        {
+          "name": "poe2",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "06:67:50:8E:6F:7E",
+          "ipConfig": null
+        },
+        {
+          "name": "poe3",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "A8:7D:3C:B6:0B:DD",
+          "ipConfig": null
+        },
+        {
+          "name": "poe4",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "41:00:E4:12:7F:33",
+          "ipConfig": null
+        },
+        {
+          "name": "poe5",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "69:C8:B2:09:2D:1B",
+          "ipConfig": null
+        },
+        {
+          "name": "poe6",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "AA:ED:8A:1B:D7:E1",
+          "ipConfig": null
+        },
+        {
+          "name": "poe7",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "E6:D9:13:F0:FB:0C",
+          "ipConfig": null
+        },
+        {
+          "name": "poe8",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "87:1C:16:02:F5:A3",
+          "ipConfig": null
+        },
+        {
+          "name": "poe9",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "0F:2C:66:13:80:FF",
+          "ipConfig": null
+        },
+        {
+          "name": "poe10",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "CD:64:CE:0D:80:DE",
+          "ipConfig": null
+        },
+        {
+          "name": "poe11",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "86:D0:04:47:53:86",
+          "ipConfig": null
+        },
+        {
+          "name": "poe12",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "AE:ED:61:2C:57:CD",
+          "ipConfig": null
+        },
+        {
+          "name": "poe13",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "15:B9:95:82:A6:FD",
+          "ipConfig": null
+        },
+        {
+          "name": "poe14",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "BE:32:15:3C:5A:0E",
+          "ipConfig": null
+        },
+        {
+          "name": "poe15",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "FF:86:2C:32:5C:85",
+          "ipConfig": null
+        }
+      ],
+      "ports": 16,
+      "vlans": {
+        "1": {
+          "name": "default",
+          "network": "192.168.1.0/24",
+          "gateway": "192.168.1.254"
+        }
+      },
+      "_vlanPortConfig": {},
+      "inheritedVlan": {
+        "vlanId": 1,
+        "network": "192.168.1.0/24",
+        "gateway": "192.168.1.254",
+        "dhcp": true
+      }
+    },
+    {
+      "id": "dev32",
+      "type": "Camera",
+      "name": "Cam1Pis2",
+      "x": 329.119008548386,
+      "y": 325.1494270739723,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.20.10",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.1.1",
+        "dhcpEnabled": false
+      },
+      "interfaces": [
+        {
+          "name": "ETH-POE",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "C3:AB:B8:65:01:C0",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev33",
+      "type": "Camera",
+      "name": "Cam2Pis2",
+      "x": 534.0518932719574,
+      "y": 328.90011279546826,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.20.12",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.1.1",
+        "dhcpEnabled": false
+      },
+      "interfaces": [
+        {
+          "name": "ETH-POE",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "D9:D6:A9:DF:34:53",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev34",
+      "type": "PC",
+      "name": "PCCCables",
+      "x": 429.0862693891524,
+      "y": 613.9522276291699,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.20",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.1.254",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1(VLAN1)",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH0",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "25:7A:9E:99:D9:81",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "51:C7:8D:5D:97:94",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev52",
+      "type": "Phone",
+      "name": "Phone52",
+      "x": 611.7462243693916,
+      "y": 204.68096964637647,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.11",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.1.254",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1(VLAN1)",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "150Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "13:57:07:FF:B3:A7",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev53",
+      "type": "SwitchPoE",
+      "name": "SwitchP3",
+      "x": 905.9294917952617,
+      "y": 460.69141352605425,
+      "status": "up",
+      "ipConfig": null,
+      "interfaces": [
+        {
+          "name": "FIB-IN",
+          "type": "UPLINK",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "D9:45:97:4E:0F:24",
+          "ipConfig": null
+        },
+        {
+          "name": "FIB-OUT",
+          "type": "UPLINK",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "5D:36:89:FC:AC:63",
+          "ipConfig": null
+        },
+        {
+          "name": "poe2",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "2F:FB:E8:38:70:D0",
+          "ipConfig": null
+        },
+        {
+          "name": "poe3",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "E4:BD:51:F7:E3:AF",
+          "ipConfig": null
+        },
+        {
+          "name": "poe4",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "42:F9:2E:05:FA:97",
+          "ipConfig": null
+        },
+        {
+          "name": "poe5",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "F2:3D:9F:B9:E9:DF",
+          "ipConfig": null
+        },
+        {
+          "name": "poe6",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "8B:07:02:0B:F3:48",
+          "ipConfig": null
+        },
+        {
+          "name": "poe7",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "9C:EC:63:BE:76:26",
+          "ipConfig": null
+        },
+        {
+          "name": "poe8",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "EA:D2:A0:4E:68:5E",
+          "ipConfig": null
+        },
+        {
+          "name": "poe9",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "94:14:28:51:7D:FD",
+          "ipConfig": null
+        },
+        {
+          "name": "poe10",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "0D:2E:91:8E:72:14",
+          "ipConfig": null
+        },
+        {
+          "name": "poe11",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "00:84:5F:98:E1:2C",
+          "ipConfig": null
+        },
+        {
+          "name": "poe12",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "D7:E0:2F:D5:D1:F8",
+          "ipConfig": null
+        },
+        {
+          "name": "poe13",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "51:2C:12:B4:ED:B4",
+          "ipConfig": null
+        },
+        {
+          "name": "poe14",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "19:A9:C8:26:A3:45",
+          "ipConfig": null
+        },
+        {
+          "name": "poe15",
+          "type": "LAN-POE",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "56:B2:D3:BE:D0:2D",
+          "ipConfig": null
+        }
+      ],
+      "ports": 16,
+      "vlans": {
+        "1": {
+          "name": "default",
+          "network": "192.168.1.0/24",
+          "gateway": "192.168.1.254"
+        }
+      },
+      "_vlanPortConfig": {},
+      "inheritedVlan": {
+        "vlanId": 2,
+        "network": "192.168.2.0/24",
+        "gateway": "192.168.2.254",
+        "dhcp": true
+      }
+    },
+    {
+      "id": "dev56",
+      "type": "Camera",
+      "name": "Camera56",
+      "x": 906.969397021739,
+      "y": 253.6302357424301,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "0.0.0.0",
+        "subnetMask": "255.255.255.0",
+        "gateway": ""
+      },
+      "interfaces": [
+        {
+          "name": "ETH-POE",
+          "type": "LAN",
+          "speed": "100Mbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "6C:9F:52:CA:A6:FA",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev58",
+      "type": "AP",
+      "name": "AP3",
+      "x": 1085.298728901273,
+      "y": 355.8231987529849,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.2.10",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.2.254",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1(VLAN2)",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH-UP",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "25:22:71:46:39:9F",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "73:7F:D6:15:8C:DA",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN-MESH",
+          "type": "LAN",
+          "speed": "867Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "20:6D:55:17:70:36",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN1",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "F7:83:FA:0A:F3:44",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN2",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "31:46:6D:24:5E:2E",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN3",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "9E:90:46:F2:BB:79",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN4",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "F0:A5:2F:80:B9:3C",
+          "ipConfig": null
+        }
+      ],
+      "ssid": "N813"
+    },
+    {
+      "id": "dev59",
+      "type": "Server",
+      "name": "Server2",
+      "x": 611.3009725658613,
+      "y": 529.4783926540512,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.1.12",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.1.254",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1(VLAN1)",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH0",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "CC:02:C1:61:F4:95",
+          "ipConfig": null
+        },
+        {
+          "name": "ETH1",
+          "type": "LAN",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "06:11:E2:FE:84:C5",
+          "ipConfig": null
+        },
+        {
+          "name": "MGMT",
+          "type": "MGMT",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "55:16:20:34:D7:7F",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev60",
+      "type": "Server",
+      "name": "ServeR3",
+      "x": 1093.6410894127762,
+      "y": 553.7594649464312,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.2.11",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.2.254",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1(VLAN2)",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH0",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "AE:EC:48:4F:A0:84",
+          "ipConfig": null
+        },
+        {
+          "name": "ETH1",
+          "type": "LAN",
+          "speed": "10Gbps",
+          "mediaType": "fibra",
+          "vlan": 1,
+          "status": "up",
+          "mac": "E5:BA:4D:02:79:60",
+          "ipConfig": null
+        },
+        {
+          "name": "MGMT",
+          "type": "MGMT",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "94:5B:5B:ED:46:F3",
+          "ipConfig": null
+        }
+      ]
+    },
+    {
+      "id": "dev61",
+      "type": "Laptop",
+      "name": "Laptop3c",
+      "x": 899.4916084177917,
+      "y": 667.576991316963,
+      "status": "up",
+      "ipConfig": {
+        "ipAddress": "192.168.2.12",
+        "subnetMask": "255.255.255.0",
+        "gateway": "192.168.2.254",
+        "dns": [
+          "8.8.8.8"
+        ],
+        "dhcpEnabled": true,
+        "dhcpServer": "Router1(VLAN2)",
+        "leaseTime": 86400
+      },
+      "interfaces": [
+        {
+          "name": "ETH0",
+          "type": "LAN",
+          "speed": "1Gbps",
+          "mediaType": "cobre",
+          "vlan": 1,
+          "status": "up",
+          "mac": "26:0D:59:BE:CC:FA",
+          "ipConfig": null
+        },
+        {
+          "name": "WLAN0",
+          "type": "LAN",
+          "speed": "300Mbps",
+          "mediaType": "wireless",
+          "vlan": 1,
+          "status": "up",
+          "mac": "B4:4C:3A:89:A1:D5",
+          "ipConfig": null
+        }
+      ]
+    }
+  ],
+  "connections": [
+    {
+      "fromId": "dev1",
+      "toId": "dev7",
+      "fromIntf": "WAN0",
+      "toIntf": "FIB-IN",
+      "status": "up",
+      "speed": "10Gbps",
+      "type": "fibra",
+      "linkState": {
+        "bandwidth": 10000,
+        "latency": 0.5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev4",
+      "toId": "dev7",
+      "fromIntf": "ETH-POE",
+      "toIntf": "poe2",
+      "status": "up",
+      "speed": "100Mbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 100,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev7",
+      "toId": "dev8",
+      "fromIntf": "poe3",
+      "toIntf": "ETH-UP",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev8",
+      "toId": "dev14",
+      "fromIntf": "WLAN0",
+      "toIntf": "WLAN0",
+      "status": "up",
+      "speed": "150Mbps",
+      "type": "wireless",
+      "linkState": {
+        "bandwidth": 150,
+        "latency": 5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev8",
+      "toId": "dev18",
+      "fromIntf": "WLAN-MESH",
+      "toIntf": "WLAN0",
+      "status": "up",
+      "speed": "150Mbps",
+      "type": "wireless",
+      "linkState": {
+        "bandwidth": 150,
+        "latency": 5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev7",
+      "toId": "dev22",
+      "fromIntf": "poe4",
+      "toIntf": "ETH0",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev7",
+      "toId": "dev23",
+      "fromIntf": "poe5",
+      "toIntf": "ETH0",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev7",
+      "toId": "dev25",
+      "fromIntf": "poe6",
+      "toIntf": "ETH-POE",
+      "status": "up",
+      "speed": "100Mbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 100,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev7",
+      "toId": "dev26",
+      "fromIntf": "FIB-OUT",
+      "toIntf": "ETH1",
+      "status": "up",
+      "speed": "10Gbps",
+      "type": "fibra",
+      "linkState": {
+        "bandwidth": 10000,
+        "latency": 0.5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev31",
+      "toId": "dev9",
+      "fromIntf": "poe3",
+      "toIntf": "ETH-UP",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev1",
+      "toId": "dev31",
+      "fromIntf": "LAN0",
+      "toIntf": "FIB-IN",
+      "status": "up",
+      "speed": "10Gbps",
+      "type": "fibra",
+      "linkState": {
+        "bandwidth": 10000,
+        "latency": 0.5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev32",
+      "toId": "dev31",
+      "fromIntf": "ETH-POE",
+      "toIntf": "poe2",
+      "status": "up",
+      "speed": "100Mbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 100,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev33",
+      "toId": "dev31",
+      "fromIntf": "ETH-POE",
+      "toIntf": "poe4",
+      "status": "up",
+      "speed": "100Mbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 100,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev31",
+      "toId": "dev34",
+      "fromIntf": "poe5",
+      "toIntf": "ETH0",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev9",
+      "toId": "dev52",
+      "fromIntf": "WLAN-MESH",
+      "toIntf": "WLAN0",
+      "status": "up",
+      "speed": "150Mbps",
+      "type": "wireless",
+      "linkState": {
+        "bandwidth": 150,
+        "latency": 5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev1",
+      "toId": "dev53",
+      "fromIntf": "LAN1",
+      "toIntf": "FIB-IN",
+      "status": "up",
+      "speed": "10Gbps",
+      "type": "fibra",
+      "linkState": {
+        "bandwidth": 10000,
+        "latency": 0.5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev56",
+      "toId": "dev53",
+      "fromIntf": "ETH-POE",
+      "toIntf": "poe2",
+      "status": "up",
+      "speed": "100Mbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 100,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "down"
+      }
+    },
+    {
+      "fromId": "dev58",
+      "toId": "dev53",
+      "fromIntf": "ETH-UP",
+      "toIntf": "poe3",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev60",
+      "toId": "dev53",
+      "fromIntf": "ETH1",
+      "toIntf": "FIB-OUT",
+      "status": "up",
+      "speed": "10Gbps",
+      "type": "fibra",
+      "linkState": {
+        "bandwidth": 10000,
+        "latency": 0.5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev61",
+      "toId": "dev53",
+      "fromIntf": "ETH0",
+      "toIntf": "poe4",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev31",
+      "toId": "dev59",
+      "fromIntf": "FIB-OUT",
+      "toIntf": "ETH1",
+      "status": "up",
+      "speed": "10Gbps",
+      "type": "fibra",
+      "linkState": {
+        "bandwidth": 10000,
+        "latency": 0.5,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev7",
+      "toId": "dev31",
+      "fromIntf": "poe7",
+      "toIntf": "poe6",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    },
+    {
+      "fromId": "dev31",
+      "toId": "dev53",
+      "fromIntf": "poe7",
+      "toIntf": "poe5",
+      "status": "up",
+      "speed": "1Gbps",
+      "type": "cobre",
+      "linkState": {
+        "bandwidth": 1000,
+        "latency": 1,
+        "lossRate": 0,
+        "status": "up"
+      }
+    }
+  ],
+  "annotations": [],
+  "mplsLSPs": [],
+  "vpnTunnels": []
+}
